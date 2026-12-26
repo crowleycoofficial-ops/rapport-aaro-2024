@@ -20,3 +20,7 @@ Publié initialement sur Sentinel News puis dépublié, cet article analyse de m
 - **Date du rapport officiel analysé** : 8 mars 2024. La date de publication de l’analyse n’est pas établie ici.
 - **Format** : Analyse critique
 - **Durée vidéo** : Live YouTube avec Baptiste Friscourt
+
+## Note de datation
+
+Le PDF de l’analyse indique « vendredi 8 mars 2023 » en première page. Le rapport officiel lié porte la date de février 2024 et sa présentation publique date du 8 mars 2024. La date de publication de l’analyse reste à confirmer ; le document conservé est inchangé.

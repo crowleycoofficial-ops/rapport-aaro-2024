@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Pour citer cette analyse, utilisez les métadonnées ci-dessous."
+type: generic
+title: "Rapport historique de l’AARO ou comment l’AARO essaye de noyer le poisson"
+authors:
+  - family-names: Mathieu
+    given-names: François
+    orcid: "https://orcid.org/0009-0008-9301-9793"
+repository-code: "https://github.com/crowleycoofficial-ops/rapport-aaro-2024"

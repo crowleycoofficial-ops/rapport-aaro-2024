@@ -7,3 +7,11 @@ authors:
     given-names: François
     orcid: "https://orcid.org/0009-0008-9301-9793"
 repository-code: "https://github.com/crowleycoofficial-ops/rapport-aaro-2024"
+preferred-citation:
+  type: generic
+  title: "Rapport historique de l’AARO ou comment l’AARO essaye de noyer le poisson"
+  authors:
+    - family-names: Mathieu
+      given-names: François
+      orcid: "https://orcid.org/0009-0008-9301-9793"
+  url: "https://github.com/crowleycoofficial-ops/rapport-aaro-2024/blob/main/Rapport_historique_de_l_AARO_ou_comment_l_AARO_essaye_de_noyer_le_poisson.pdf"
